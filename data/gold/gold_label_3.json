@@ -1,0 +1,21 @@
+{
+  "pair_id": "goradia-pair3",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?",
+    "authors": "Yongqiang Chen, Gang Niu, James Cheng, Bo Han, Masashi Sugiyama",
+    "year": 2026,
+    "doi_or_url": "https://arxiv.org/pdf/2510.20963"
+  },
+  "paper_b": {
+    "title": "The Flip-Test: A Behavioral Diagnostic for Multi-Agent Debate Failures",
+    "authors": "Julia Hu, Alfred Shen, Kumar Lakshmipathi",
+    "year": 2026,
+    "doi_or_url": "https://aclanthology.org/2026.insights-1.8.pdf"
+  },
+  "conflicting_claim": "Multi-agent debate (MAD) reliably improves LLM reasoning and error detection over single-agent baselines rather than causing net accuracy harm.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Sections 2.3 and error-detection experiments on ReaLMistake (verify exact section/table numbers in the PDF): Argues that standard MAD protocols suffer from debate hacking, premature consensus, or overconfidence, but shows that Collaborative MAD (ColMAD) under comparable budgets can elicit complementary information and improve over single-agent baselines.",
+  "evidence_b": "Section 4.1 and abstract/results on MuSiQue and GSM8K (verify exact table/figure numbers in the PDF): Finds high flip rates (65-70% on 8B models on MuSiQue) where answer flips destroy an available correct answer roughly 2.4x as often as they create one (48.9% vs. 20.3% on Llama 3.1 8B; 44.2% vs. 18.0% on Ministral 3 8B) at ~5x greedy token cost, while noting a shift toward net gains at 70B scale.",
+  "explanation": "Chen et al. conclude that well-structured multi-agent debate (specifically ColMAD) can overcome debate pathologies and outperform single-agent baselines on error detection under equal budgets, whereas Hu et al. find that debate on 8B models frequently causes net-harmful answer flips at high token cost. The conflict stems from differences in debate protocol design (collaborative incentive alignment vs. standard debate), task types, and model scale."
+}

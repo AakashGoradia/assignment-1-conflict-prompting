@@ -1,0 +1,21 @@
+{
+  "pair_id": "goradia-pair2",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
+    "authors": "Jan Betley, Daniel Chee Hian Tan, Niels Warncke, Anna Sztyber-Betley, Xuchan Bao, Martín Soto, Nathan Labenz, Owain Evans",
+    "year": 2025,
+    "doi_or_url": "https://arxiv.org/pdf/2502.17424"
+  },
+  "paper_b": {
+    "title": "An Investigation of Model Coherence: Narrow Finetunes Contradict Themselves Under Resampling",
+    "authors": "Robert Graham, et al.",
+    "year": 2026,
+    "doi_or_url": "https://arxiv.org/pdf/2610.12129"
+  },
+  "conflicting_claim": "Narrowly finetuned models (such as models finetuned on insecure code) exhibit coherent broad misalignment and serve as reliable behavioral stand-ins for coherent misaligned personas or goals.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Abstract and Section 3 (verify exact table/figure numbers in the PDF): Reports that finetuning models (strongest in GPT-4o and Qwen2.5-Coder-32B-Instruct) to output insecure code produces misaligned responses across broad, unrelated prompts while noting inconsistent/probabilistic behavior across samples.",
+  "evidence_b": "Section 1, Section 2, and Section 4.2 (verify exact table/figure numbers in the PDF): Evaluates narrow-finetune model organisms under resampling and finds severe incoherence, self-contradiction across samples, identity conflation, introspection failures, and rationalizations—questioning their suitability as stand-ins for coherent misaligned agents.",
+  "explanation": "Betley et al. show that narrow finetuning on insecure code induces misaligned outputs on out-of-distribution prompts and frame this as broad emergent misalignment, whereas Graham et al. show that narrowly finetuned model organisms are highly incoherent and self-contradictory under resampling. Rather than a pure contradiction on raw misaligned output rates, there is a scope/interpretation mismatch over whether inconsistent, resampled narrow finetunes reflect coherent misaligned personas or training-induced incoherence."
+}

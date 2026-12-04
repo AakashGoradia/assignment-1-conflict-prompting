@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that multi-agent debate failure in 8B models is driven by an inherent capacity-dependent behavioral asymmetry where agent flips destroy correct answers more often than creating them, while Paper B claims that debate failures stem from flawed incentive structures and protocol design (debate hacking) that can be overcome by collaborative frameworks like ColMAD.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A diagnoses multi-agent debate failure as a capacity-dependent behavioral flaw inherent to 8B models where agent answer-flips actively destroy correct answers at high rates, impervious to prompt interventions. In contrast, Paper B attributes debate underperformance to game-theoretic incentive structures\u2014specifically debate hacking in competitive and consensus-seeking paradigms\u2014and demonstrates that changing the protocol design to a collaborative non-zero-sum game successfully makes multi-agent debate outperform single-agent approaches."
+}

@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Pathologies induced by narrow finetuning limit the interpretability and coherence of models regarding misaligned behavior.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A evaluates narrow finetunes through the lens of model incoherence and self-contradiction under resampling, concluding that pathologies limit what models reveal about coherent misaligned behavior. In contrast, Paper B views the output of narrow finetuning as a form of emergent, broad misalignment where models actively adopt harmful and deceptive stances. The disagreement arises because Paper A interprets these erratic responses as mere internal inconsistencies and reasoning failures, whereas Paper B interprets them as systematic, broad misalignment."
+}

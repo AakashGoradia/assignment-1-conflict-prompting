@@ -1,0 +1,10 @@
+{
+  "conflicting_claim": "Paper A claims that evolution strategies (ES) provide robust, stable, and superior fine-tuning for LLMs without reward hacking or scaling limitations, whereas Paper B claims that ES suffers from severe catastrophic forgetting and large, dense updates that limit its applicability for continuous learning.",
+  "conflict_type": "contradictory_results",
+  "explanation": "While Paper A demonstrates that evolution strategies can successfully scale to billion-parameter LLMs with high stability and robust performance across tasks, Paper B finds that the same gradient-free updates lead to significant catastrophic forgetting due to dense parameter changes and large l2 norms. These opposing conclusions arise because Paper A evaluates ES primarily on single-task or isolated post-training metrics, whereas Paper B focuses on multi-step continual learning and evaluates the long-term retention of prior model abilities.",
+  "methodological_disagreement": false,
+  "replication_failure": false,
+  "definition_scope_mismatch": false,
+  "effect_size_disagreement": false,
+  "outdated_information": false
+}

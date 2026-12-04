@@ -1,0 +1,21 @@
+{
+  "pair_id": "goradia-pair1",
+  "domain": "computer science",
+  "paper_a": {
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "authors": "Xin Qiu, Yulu Gan, Conor F. Hayes, Qiyao Liang, Yinggan Xu, Roberto Dailey, Elliot Meyerson, Babak Hodjat, Risto Miikkulainen",
+    "year": 2026,
+    "doi_or_url": "https://arxiv.org/pdf/2509.24372"
+  },
+  "paper_b": {
+    "title": "Evolutionary Strategies at Scale lead to Catastrophic Forgetting",
+    "authors": "Immanuel Abdi, Akshat Gupta, Micah Mok, Alex Lu, Nicholas Lee, Gopala Anumanchipalli",
+    "year": 2026,
+    "doi_or_url": "https://aclanthology.org/2026.acl-short.18.pdf"
+  },
+  "conflicting_claim": "Evolution Strategies (ES) serve as a viable, high-performing fine-tuning paradigm for LLMs compared to reinforcement learning / GRPO without causing severe degradation of prior capabilities.",
+  "conflict_type": "effect_size_disagreement",
+  "evidence_a": "Abstract and ICML 2026 findings: Reports full-parameter ES fine-tuning at billion-parameter scale without dimensionality reduction, claiming ES can match or outperform RL implementations across axes such as delayed rewards, robustness across base LLMs, reduced reward hacking, and training stability (verify exact section/table numbers in the PDF).",
+  "evidence_b": "Sections 3.1 and 3.3 (and ACL 2026 findings): Reports that while ES can reach comparable new-task performance to GRPO on math/reasoning benchmarks, prior-task accuracy (e.g., HellaSwag) systematically deteriorates as ES training proceeds, linked to growing update norms in ES checkpoints.",
+  "explanation": "While Qiu et al. present ES at scale as a strong, stable post-training alternative to RL for LLMs, Abdi et al. find that fine-tuning with ES leads to systematic degradation of prior-task performance (catastrophic forgetting) compared to GRPO as training progresses. The disagreement reflects both differing emphasis on post-training benefits vs. forgetting trade-offs and experimental/benchmark scope differences."
+}

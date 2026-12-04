@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that evolution strategies (ES) provide a robust, stable, and superior alternative to reinforcement learning for LLM fine-tuning, whereas Paper B claims that ES leads to catastrophic forgetting of prior abilities due to dense, large-norm updates, limiting its practical applicability.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A evaluates evolution strategies for full-parameter fine-tuning at scale and highlights its advantages in training stability, robustness, and resistance to reward hacking compared to RL. In contrast, Paper B investigates the continual learning aspect of ES and demonstrates that while it achieves competitive task performance, it suffers from severe catastrophic forgetting because its updates are less sparse and possess much larger l2 norms than RL algorithms like GRPO. Thus, the two papers reach fundamentally opposing conclusions regarding the overall reliability and robustness of ES as a post-training paradigm."
+}

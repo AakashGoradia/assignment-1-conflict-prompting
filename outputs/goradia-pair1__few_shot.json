@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Evolution strategies (ES) provide a robust, stable, and viable paradigm for LLM fine-tuning without significant drawbacks compared to reinforcement learning.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A claims that evolution strategies successfully scale to billion-parameter LLMs, offering superior training stability, robustness, and resistance to reward hacking compared to RL. In contrast, Paper B demonstrates that scaling ES leads to severe catastrophic forgetting caused by dense updates with large L2 norms, thereby limiting its viability for online or post-training deployment. The two studies directly contradict each other regarding the overall viability and stability of ES as a replacement or alternative to reinforcement learning."
+}
